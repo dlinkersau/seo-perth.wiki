@@ -110,10 +110,10 @@ A: While it's possible to do basic SEO for your business, hiring a reputable SEO
 
 **Relevant content:**
 
-[How SEO Services in Perth Can Skyrocket Your Business](https://sites.google.com/view/dlinkers/home)
-
 [From Local to Global: How SEO Services in Perth Can Skyrocket Your Business](https://sites.google.com/view/dlinkers/home)
 
 [DLiNKERS Digital’ Profile](https://social.msdn.microsoft.com/Profile/DLiNKERS%20Digital)
 
-[Boost Your Business Visibility with SEO Perth](https://dlinkers.s3.us-east-005.backblazeb2.com/)
+[Boost Your Business Visibility with SEO Perth](https://dlinkers.s3.us-east-005.backblazeb2.com/SEO+Perth.pdf)
+
+[Maximize ROI with Effective SEO in Perth](https://gitlab.com/dlinkersau/seo-perth/-/wikis/home)
